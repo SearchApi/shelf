@@ -1,0 +1,1460 @@
+{
+  "projects": [
+    {
+      "id": "us-300",
+      "name": "300 searches on amazon.com",
+      "amazonDomain": "amazon.com",
+      "pages": 3,
+      "keywords": [
+        {
+          "q": "wireless mouse",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "mechanical keyboard",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "usb c hub",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "laptop stand",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "webcam",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "monitor arm",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "external ssd",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "usb c cable",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "laptop sleeve",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "mouse pad",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "hdmi cable",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "wireless keyboard",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "laptop charger",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "ethernet cable",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "microsd card",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "usb flash drive",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "docking station",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "keyboard wrist rest",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "portable monitor",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "kvm switch",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "office chair",
+          "group": "Home office"
+        },
+        {
+          "q": "standing desk",
+          "group": "Home office"
+        },
+        {
+          "q": "desk lamp",
+          "group": "Home office"
+        },
+        {
+          "q": "desk organizer",
+          "group": "Home office"
+        },
+        {
+          "q": "footrest",
+          "group": "Home office"
+        },
+        {
+          "q": "monitor light bar",
+          "group": "Home office"
+        },
+        {
+          "q": "cable management box",
+          "group": "Home office"
+        },
+        {
+          "q": "desk mat",
+          "group": "Home office"
+        },
+        {
+          "q": "noise cancelling headphones",
+          "group": "Home office"
+        },
+        {
+          "q": "whiteboard",
+          "group": "Home office"
+        },
+        {
+          "q": "paper shredder",
+          "group": "Home office"
+        },
+        {
+          "q": "label maker",
+          "group": "Home office"
+        },
+        {
+          "q": "chair cushion",
+          "group": "Home office"
+        },
+        {
+          "q": "filing cabinet",
+          "group": "Home office"
+        },
+        {
+          "q": "desk fan",
+          "group": "Home office"
+        },
+        {
+          "q": "printer paper",
+          "group": "Home office"
+        },
+        {
+          "q": "document scanner",
+          "group": "Home office"
+        },
+        {
+          "q": "ring light",
+          "group": "Home office"
+        },
+        {
+          "q": "bookshelf",
+          "group": "Home office"
+        },
+        {
+          "q": "air purifier",
+          "group": "Home office"
+        },
+        {
+          "q": "air fryer",
+          "group": "Kitchen"
+        },
+        {
+          "q": "coffee maker",
+          "group": "Kitchen"
+        },
+        {
+          "q": "blender",
+          "group": "Kitchen"
+        },
+        {
+          "q": "instant pot",
+          "group": "Kitchen"
+        },
+        {
+          "q": "chef knife",
+          "group": "Kitchen"
+        },
+        {
+          "q": "cast iron skillet",
+          "group": "Kitchen"
+        },
+        {
+          "q": "cutting board",
+          "group": "Kitchen"
+        },
+        {
+          "q": "food storage containers",
+          "group": "Kitchen"
+        },
+        {
+          "q": "electric kettle",
+          "group": "Kitchen"
+        },
+        {
+          "q": "toaster",
+          "group": "Kitchen"
+        },
+        {
+          "q": "rice cooker",
+          "group": "Kitchen"
+        },
+        {
+          "q": "nonstick pan",
+          "group": "Kitchen"
+        },
+        {
+          "q": "stand mixer",
+          "group": "Kitchen"
+        },
+        {
+          "q": "espresso machine",
+          "group": "Kitchen"
+        },
+        {
+          "q": "meat thermometer",
+          "group": "Kitchen"
+        },
+        {
+          "q": "dish rack",
+          "group": "Kitchen"
+        },
+        {
+          "q": "water filter pitcher",
+          "group": "Kitchen"
+        },
+        {
+          "q": "kitchen scale",
+          "group": "Kitchen"
+        },
+        {
+          "q": "can opener",
+          "group": "Kitchen"
+        },
+        {
+          "q": "spice rack",
+          "group": "Kitchen"
+        },
+        {
+          "q": "yoga mat",
+          "group": "Fitness"
+        },
+        {
+          "q": "dumbbells",
+          "group": "Fitness"
+        },
+        {
+          "q": "resistance bands",
+          "group": "Fitness"
+        },
+        {
+          "q": "kettlebell",
+          "group": "Fitness"
+        },
+        {
+          "q": "foam roller",
+          "group": "Fitness"
+        },
+        {
+          "q": "jump rope",
+          "group": "Fitness"
+        },
+        {
+          "q": "pull up bar",
+          "group": "Fitness"
+        },
+        {
+          "q": "adjustable dumbbells",
+          "group": "Fitness"
+        },
+        {
+          "q": "exercise bike",
+          "group": "Fitness"
+        },
+        {
+          "q": "treadmill",
+          "group": "Fitness"
+        },
+        {
+          "q": "weight bench",
+          "group": "Fitness"
+        },
+        {
+          "q": "ab roller",
+          "group": "Fitness"
+        },
+        {
+          "q": "fitness tracker",
+          "group": "Fitness"
+        },
+        {
+          "q": "protein powder",
+          "group": "Fitness"
+        },
+        {
+          "q": "shaker bottle",
+          "group": "Fitness"
+        },
+        {
+          "q": "gym bag",
+          "group": "Fitness"
+        },
+        {
+          "q": "lifting straps",
+          "group": "Fitness"
+        },
+        {
+          "q": "massage gun",
+          "group": "Fitness"
+        },
+        {
+          "q": "walking pad",
+          "group": "Fitness"
+        },
+        {
+          "q": "yoga blocks",
+          "group": "Fitness"
+        },
+        {
+          "q": "dog bed",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "cat litter box",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog harness",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "cat tree",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog toys",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "cat food",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog food",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "pet water fountain",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog leash",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "cat scratcher",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog crate",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "flea treatment for dogs",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "pet hair remover",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog shampoo",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "automatic cat feeder",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog nail clippers",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "cat toys",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog poop bags",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "pet carrier",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "dog training treats",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "baby monitor",
+          "group": "Baby"
+        },
+        {
+          "q": "diaper bag",
+          "group": "Baby"
+        },
+        {
+          "q": "baby bottles",
+          "group": "Baby"
+        },
+        {
+          "q": "stroller",
+          "group": "Baby"
+        },
+        {
+          "q": "car seat",
+          "group": "Baby"
+        },
+        {
+          "q": "baby carrier",
+          "group": "Baby"
+        },
+        {
+          "q": "white noise machine",
+          "group": "Baby"
+        },
+        {
+          "q": "baby wipes",
+          "group": "Baby"
+        },
+        {
+          "q": "diapers",
+          "group": "Baby"
+        },
+        {
+          "q": "high chair",
+          "group": "Baby"
+        },
+        {
+          "q": "baby bath tub",
+          "group": "Baby"
+        },
+        {
+          "q": "pacifier",
+          "group": "Baby"
+        },
+        {
+          "q": "crib mattress",
+          "group": "Baby"
+        },
+        {
+          "q": "baby swaddle",
+          "group": "Baby"
+        },
+        {
+          "q": "bottle sterilizer",
+          "group": "Baby"
+        },
+        {
+          "q": "play mat",
+          "group": "Baby"
+        },
+        {
+          "q": "teething toys",
+          "group": "Baby"
+        },
+        {
+          "q": "baby thermometer",
+          "group": "Baby"
+        },
+        {
+          "q": "nursing pillow",
+          "group": "Baby"
+        },
+        {
+          "q": "baby gate",
+          "group": "Baby"
+        },
+        {
+          "q": "sunscreen",
+          "group": "Beauty"
+        },
+        {
+          "q": "hair dryer",
+          "group": "Beauty"
+        },
+        {
+          "q": "electric toothbrush",
+          "group": "Beauty"
+        },
+        {
+          "q": "moisturizer",
+          "group": "Beauty"
+        },
+        {
+          "q": "vitamin c serum",
+          "group": "Beauty"
+        },
+        {
+          "q": "hair straightener",
+          "group": "Beauty"
+        },
+        {
+          "q": "beard trimmer",
+          "group": "Beauty"
+        },
+        {
+          "q": "makeup brushes",
+          "group": "Beauty"
+        },
+        {
+          "q": "retinol cream",
+          "group": "Beauty"
+        },
+        {
+          "q": "lip balm",
+          "group": "Beauty"
+        },
+        {
+          "q": "curling iron",
+          "group": "Beauty"
+        },
+        {
+          "q": "face wash",
+          "group": "Beauty"
+        },
+        {
+          "q": "nail clippers",
+          "group": "Beauty"
+        },
+        {
+          "q": "dry shampoo",
+          "group": "Beauty"
+        },
+        {
+          "q": "eyelash curler",
+          "group": "Beauty"
+        },
+        {
+          "q": "shampoo",
+          "group": "Beauty"
+        },
+        {
+          "q": "hair clippers",
+          "group": "Beauty"
+        },
+        {
+          "q": "foundation makeup",
+          "group": "Beauty"
+        },
+        {
+          "q": "micellar water",
+          "group": "Beauty"
+        },
+        {
+          "q": "tweezers",
+          "group": "Beauty"
+        },
+        {
+          "q": "cordless drill",
+          "group": "Tools"
+        },
+        {
+          "q": "tool set",
+          "group": "Tools"
+        },
+        {
+          "q": "screwdriver set",
+          "group": "Tools"
+        },
+        {
+          "q": "tape measure",
+          "group": "Tools"
+        },
+        {
+          "q": "stud finder",
+          "group": "Tools"
+        },
+        {
+          "q": "laser level",
+          "group": "Tools"
+        },
+        {
+          "q": "socket set",
+          "group": "Tools"
+        },
+        {
+          "q": "utility knife",
+          "group": "Tools"
+        },
+        {
+          "q": "work gloves",
+          "group": "Tools"
+        },
+        {
+          "q": "flashlight",
+          "group": "Tools"
+        },
+        {
+          "q": "multimeter",
+          "group": "Tools"
+        },
+        {
+          "q": "allen wrench set",
+          "group": "Tools"
+        },
+        {
+          "q": "pliers set",
+          "group": "Tools"
+        },
+        {
+          "q": "wet dry vacuum",
+          "group": "Tools"
+        },
+        {
+          "q": "circular saw",
+          "group": "Tools"
+        },
+        {
+          "q": "drill bit set",
+          "group": "Tools"
+        },
+        {
+          "q": "hammer",
+          "group": "Tools"
+        },
+        {
+          "q": "headlamp",
+          "group": "Tools"
+        },
+        {
+          "q": "wire stripper",
+          "group": "Tools"
+        },
+        {
+          "q": "tool box",
+          "group": "Tools"
+        },
+        {
+          "q": "camping tent",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "sleeping bag",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "camping chair",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "rechargeable headlamp",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "cooler",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "hammock",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "camping stove",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "hiking backpack",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "water bottle",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "trekking poles",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "portable power station",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "bug spray",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "camping lantern",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "binoculars",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "folding table",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "sleeping pad",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "fire starter",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "dry bag",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "hiking boots",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "solar charger",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "bluetooth speaker",
+          "group": "Audio"
+        },
+        {
+          "q": "wireless earbuds",
+          "group": "Audio"
+        },
+        {
+          "q": "soundbar",
+          "group": "Audio"
+        },
+        {
+          "q": "headphones",
+          "group": "Audio"
+        },
+        {
+          "q": "turntable",
+          "group": "Audio"
+        },
+        {
+          "q": "usb microphone",
+          "group": "Audio"
+        },
+        {
+          "q": "bluetooth headphones",
+          "group": "Audio"
+        },
+        {
+          "q": "portable speaker",
+          "group": "Audio"
+        },
+        {
+          "q": "earbuds",
+          "group": "Audio"
+        },
+        {
+          "q": "karaoke machine",
+          "group": "Audio"
+        },
+        {
+          "q": "headphone stand",
+          "group": "Audio"
+        },
+        {
+          "q": "audio interface",
+          "group": "Audio"
+        },
+        {
+          "q": "studio monitors",
+          "group": "Audio"
+        },
+        {
+          "q": "hearing amplifier",
+          "group": "Audio"
+        },
+        {
+          "q": "bluetooth transmitter",
+          "group": "Audio"
+        },
+        {
+          "q": "noise cancelling earbuds",
+          "group": "Audio"
+        },
+        {
+          "q": "guitar amp",
+          "group": "Audio"
+        },
+        {
+          "q": "record player",
+          "group": "Audio"
+        },
+        {
+          "q": "mp3 player",
+          "group": "Audio"
+        },
+        {
+          "q": "microphone stand",
+          "group": "Audio"
+        },
+        {
+          "q": "smart plug",
+          "group": "Smart home"
+        },
+        {
+          "q": "smart bulb",
+          "group": "Smart home"
+        },
+        {
+          "q": "robot vacuum",
+          "group": "Smart home"
+        },
+        {
+          "q": "video doorbell",
+          "group": "Smart home"
+        },
+        {
+          "q": "security camera",
+          "group": "Smart home"
+        },
+        {
+          "q": "smart thermostat",
+          "group": "Smart home"
+        },
+        {
+          "q": "smart lock",
+          "group": "Smart home"
+        },
+        {
+          "q": "smart speaker",
+          "group": "Smart home"
+        },
+        {
+          "q": "wifi router",
+          "group": "Smart home"
+        },
+        {
+          "q": "mesh wifi",
+          "group": "Smart home"
+        },
+        {
+          "q": "smart light strip",
+          "group": "Smart home"
+        },
+        {
+          "q": "air quality monitor",
+          "group": "Smart home"
+        },
+        {
+          "q": "smart switch",
+          "group": "Smart home"
+        },
+        {
+          "q": "garage door opener",
+          "group": "Smart home"
+        },
+        {
+          "q": "smart scale",
+          "group": "Smart home"
+        },
+        {
+          "q": "wifi extender",
+          "group": "Smart home"
+        },
+        {
+          "q": "smart display",
+          "group": "Smart home"
+        },
+        {
+          "q": "motion sensor light",
+          "group": "Smart home"
+        },
+        {
+          "q": "tv streaming device",
+          "group": "Smart home"
+        },
+        {
+          "q": "indoor camera",
+          "group": "Smart home"
+        },
+        {
+          "q": "packing cubes",
+          "group": "Travel"
+        },
+        {
+          "q": "carry on luggage",
+          "group": "Travel"
+        },
+        {
+          "q": "travel pillow",
+          "group": "Travel"
+        },
+        {
+          "q": "toiletry bag",
+          "group": "Travel"
+        },
+        {
+          "q": "passport holder",
+          "group": "Travel"
+        },
+        {
+          "q": "luggage tag",
+          "group": "Travel"
+        },
+        {
+          "q": "travel adapter",
+          "group": "Travel"
+        },
+        {
+          "q": "compression socks",
+          "group": "Travel"
+        },
+        {
+          "q": "travel backpack",
+          "group": "Travel"
+        },
+        {
+          "q": "luggage scale",
+          "group": "Travel"
+        },
+        {
+          "q": "portable charger",
+          "group": "Travel"
+        },
+        {
+          "q": "eye mask",
+          "group": "Travel"
+        },
+        {
+          "q": "travel bottles",
+          "group": "Travel"
+        },
+        {
+          "q": "neck wallet",
+          "group": "Travel"
+        },
+        {
+          "q": "suitcase",
+          "group": "Travel"
+        },
+        {
+          "q": "duffel bag",
+          "group": "Travel"
+        },
+        {
+          "q": "travel umbrella",
+          "group": "Travel"
+        },
+        {
+          "q": "airtag holder",
+          "group": "Travel"
+        },
+        {
+          "q": "travel wallet",
+          "group": "Travel"
+        },
+        {
+          "q": "sleep headphones",
+          "group": "Travel"
+        },
+        {
+          "q": "dash cam",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car phone mount",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car vacuum",
+          "group": "Car accessories"
+        },
+        {
+          "q": "jump starter",
+          "group": "Car accessories"
+        },
+        {
+          "q": "tire inflator",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car charger",
+          "group": "Car accessories"
+        },
+        {
+          "q": "seat covers",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car organizer",
+          "group": "Car accessories"
+        },
+        {
+          "q": "floor mats",
+          "group": "Car accessories"
+        },
+        {
+          "q": "steering wheel cover",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car air freshener",
+          "group": "Car accessories"
+        },
+        {
+          "q": "windshield sun shade",
+          "group": "Car accessories"
+        },
+        {
+          "q": "bluetooth fm transmitter",
+          "group": "Car accessories"
+        },
+        {
+          "q": "obd2 scanner",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car wash kit",
+          "group": "Car accessories"
+        },
+        {
+          "q": "trunk organizer",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car seat cushion",
+          "group": "Car accessories"
+        },
+        {
+          "q": "backup camera",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car cover",
+          "group": "Car accessories"
+        },
+        {
+          "q": "car trash can",
+          "group": "Car accessories"
+        },
+        {
+          "q": "lego set",
+          "group": "Toys and games"
+        },
+        {
+          "q": "board games",
+          "group": "Toys and games"
+        },
+        {
+          "q": "puzzle 1000 pieces",
+          "group": "Toys and games"
+        },
+        {
+          "q": "nerf gun",
+          "group": "Toys and games"
+        },
+        {
+          "q": "plush toy",
+          "group": "Toys and games"
+        },
+        {
+          "q": "playing cards",
+          "group": "Toys and games"
+        },
+        {
+          "q": "remote control car",
+          "group": "Toys and games"
+        },
+        {
+          "q": "magnetic tiles",
+          "group": "Toys and games"
+        },
+        {
+          "q": "kids tablet",
+          "group": "Toys and games"
+        },
+        {
+          "q": "drone for kids",
+          "group": "Toys and games"
+        },
+        {
+          "q": "action figures",
+          "group": "Toys and games"
+        },
+        {
+          "q": "chess set",
+          "group": "Toys and games"
+        },
+        {
+          "q": "play doh",
+          "group": "Toys and games"
+        },
+        {
+          "q": "barbie doll",
+          "group": "Toys and games"
+        },
+        {
+          "q": "rubiks cube",
+          "group": "Toys and games"
+        },
+        {
+          "q": "hot wheels",
+          "group": "Toys and games"
+        },
+        {
+          "q": "kinetic sand",
+          "group": "Toys and games"
+        },
+        {
+          "q": "bubble machine",
+          "group": "Toys and games"
+        },
+        {
+          "q": "water gun",
+          "group": "Toys and games"
+        },
+        {
+          "q": "card games",
+          "group": "Toys and games"
+        },
+        {
+          "q": "notebook",
+          "group": "Stationery"
+        },
+        {
+          "q": "gel pens",
+          "group": "Stationery"
+        },
+        {
+          "q": "planner 2026",
+          "group": "Stationery"
+        },
+        {
+          "q": "sticky notes",
+          "group": "Stationery"
+        },
+        {
+          "q": "mechanical pencil",
+          "group": "Stationery"
+        },
+        {
+          "q": "highlighters",
+          "group": "Stationery"
+        },
+        {
+          "q": "fountain pen",
+          "group": "Stationery"
+        },
+        {
+          "q": "index cards",
+          "group": "Stationery"
+        },
+        {
+          "q": "stapler",
+          "group": "Stationery"
+        },
+        {
+          "q": "pencil case",
+          "group": "Stationery"
+        },
+        {
+          "q": "markers",
+          "group": "Stationery"
+        },
+        {
+          "q": "washi tape",
+          "group": "Stationery"
+        },
+        {
+          "q": "desk calendar",
+          "group": "Stationery"
+        },
+        {
+          "q": "scissors",
+          "group": "Stationery"
+        },
+        {
+          "q": "binder",
+          "group": "Stationery"
+        },
+        {
+          "q": "journal",
+          "group": "Stationery"
+        },
+        {
+          "q": "whiteboard markers",
+          "group": "Stationery"
+        },
+        {
+          "q": "ruler",
+          "group": "Stationery"
+        },
+        {
+          "q": "erasers",
+          "group": "Stationery"
+        },
+        {
+          "q": "pens",
+          "group": "Stationery"
+        }
+      ]
+    },
+    {
+      "id": "br-60",
+      "name": "60 searches on amazon.com.br",
+      "amazonDomain": "amazon.com.br",
+      "pages": 3,
+      "keywords": [
+        {
+          "q": "mouse sem fio",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "teclado mecânico",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "hub usb c",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "suporte para notebook",
+          "group": "Computer accessories"
+        },
+        {
+          "q": "cadeira de escritório",
+          "group": "Home office"
+        },
+        {
+          "q": "mesa para notebook",
+          "group": "Home office"
+        },
+        {
+          "q": "luminária de mesa",
+          "group": "Home office"
+        },
+        {
+          "q": "fone com cancelamento de ruído",
+          "group": "Home office"
+        },
+        {
+          "q": "air fryer",
+          "group": "Kitchen"
+        },
+        {
+          "q": "cafeteira",
+          "group": "Kitchen"
+        },
+        {
+          "q": "liquidificador",
+          "group": "Kitchen"
+        },
+        {
+          "q": "panela de pressão elétrica",
+          "group": "Kitchen"
+        },
+        {
+          "q": "tapete de yoga",
+          "group": "Fitness"
+        },
+        {
+          "q": "halteres",
+          "group": "Fitness"
+        },
+        {
+          "q": "faixa elástica",
+          "group": "Fitness"
+        },
+        {
+          "q": "corda de pular",
+          "group": "Fitness"
+        },
+        {
+          "q": "cama para cachorro",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "caixa de areia para gato",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "arranhador para gato",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "ração para cachorro",
+          "group": "Pet supplies"
+        },
+        {
+          "q": "babá eletrônica",
+          "group": "Baby"
+        },
+        {
+          "q": "carrinho de bebê",
+          "group": "Baby"
+        },
+        {
+          "q": "mamadeira",
+          "group": "Baby"
+        },
+        {
+          "q": "fralda",
+          "group": "Baby"
+        },
+        {
+          "q": "protetor solar",
+          "group": "Beauty"
+        },
+        {
+          "q": "secador de cabelo",
+          "group": "Beauty"
+        },
+        {
+          "q": "escova de dente elétrica",
+          "group": "Beauty"
+        },
+        {
+          "q": "hidratante facial",
+          "group": "Beauty"
+        },
+        {
+          "q": "furadeira",
+          "group": "Tools"
+        },
+        {
+          "q": "jogo de ferramentas",
+          "group": "Tools"
+        },
+        {
+          "q": "trena",
+          "group": "Tools"
+        },
+        {
+          "q": "lanterna",
+          "group": "Tools"
+        },
+        {
+          "q": "barraca de camping",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "saco de dormir",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "cadeira de camping",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "garrafa térmica",
+          "group": "Outdoor and camping"
+        },
+        {
+          "q": "caixa de som bluetooth",
+          "group": "Audio"
+        },
+        {
+          "q": "fone de ouvido bluetooth",
+          "group": "Audio"
+        },
+        {
+          "q": "soundbar",
+          "group": "Audio"
+        },
+        {
+          "q": "microfone",
+          "group": "Audio"
+        },
+        {
+          "q": "lâmpada inteligente",
+          "group": "Smart home"
+        },
+        {
+          "q": "tomada inteligente",
+          "group": "Smart home"
+        },
+        {
+          "q": "robô aspirador",
+          "group": "Smart home"
+        },
+        {
+          "q": "câmera de segurança wifi",
+          "group": "Smart home"
+        },
+        {
+          "q": "mala de bordo",
+          "group": "Travel"
+        },
+        {
+          "q": "organizador de mala",
+          "group": "Travel"
+        },
+        {
+          "q": "travesseiro de viagem",
+          "group": "Travel"
+        },
+        {
+          "q": "carregador portátil",
+          "group": "Travel"
+        },
+        {
+          "q": "suporte celular carro",
+          "group": "Car accessories"
+        },
+        {
+          "q": "câmera veicular",
+          "group": "Car accessories"
+        },
+        {
+          "q": "aspirador de pó para carro",
+          "group": "Car accessories"
+        },
+        {
+          "q": "carregador veicular",
+          "group": "Car accessories"
+        },
+        {
+          "q": "lego",
+          "group": "Toys and games"
+        },
+        {
+          "q": "jogo de tabuleiro",
+          "group": "Toys and games"
+        },
+        {
+          "q": "quebra cabeça 1000 peças",
+          "group": "Toys and games"
+        },
+        {
+          "q": "carrinho de controle remoto",
+          "group": "Toys and games"
+        },
+        {
+          "q": "caderno",
+          "group": "Stationery"
+        },
+        {
+          "q": "caneta gel",
+          "group": "Stationery"
+        },
+        {
+          "q": "post it",
+          "group": "Stationery"
+        },
+        {
+          "q": "planner 2026",
+          "group": "Stationery"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" fill="none">
+  <defs>
+    <radialGradient id="field" cx="50%" cy="49%" r="62%"><stop stop-color="#323168"/><stop offset=".48" stop-color="#1b1d3d"/><stop offset="1" stop-color="#101828"/></radialGradient>
+    <radialGradient id="glow"><stop stop-color="#8c51ff" stop-opacity=".42"/><stop offset=".52" stop-color="#4f39f7" stop-opacity=".12"/><stop offset="1" stop-color="#4f39f7" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="48" height="48" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#9d91ff" fill-opacity=".24"/></pattern>
+    <radialGradient id="fade"><stop stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="dotFade"><rect width="3840" height="2160" fill="url(#fade)"/></mask>
+  </defs>
+  <path fill="#101828" d="M0 0h3840v2160H0z"/><path fill="url(#field)" d="M0 0h3840v2160H0z"/>
+  <ellipse cx="1920" cy="1080" rx="1450" ry="980" fill="url(#glow)"/>
+  <path fill="url(#dots)" mask="url(#dotFade)" d="M0 0h3840v2160H0z"/>
+</svg>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shelf</title>
+  <meta name="description" content="Shelf: the Amazon shelf for a set of searches, from the SearchApi Amazon Search API. Every page of every keyword, deduplicated by ASIN, with the sales number Amazon prints on each listing. Filters and CSV, all local.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="rail" id="rail">
+      <a class="rail-brand" href="/" aria-label="Shelf by SearchApi">
+        <img class="rail-logo" src="/img/searchapi_logo_white_h.svg" alt="SearchApi">
+        <span class="rail-wordmark">Shelf</span>
+      </a>
+      <nav class="rail-scroll" aria-label="Projects and sweeps">
+        <div class="rail-heading">Projects</div>
+        <div id="rail-projects"></div>
+      </nav>
+      <div class="rail-foot">
+        <div class="rail-meter" id="usage-wrap" title="Requests to SearchApi">
+          <div class="rail-meter-row"><span id="usage">0 requests</span><span id="usage-sub"></span></div>
+          <div class="rail-bar"><i id="usage-bar"></i></div>
+        </div>
+        <div class="rail-key"><span id="key-status" class="meter">checking key…</span><button id="connect-key" class="rail-link" hidden>Connect key</button></div>
+        <button id="add-project" class="rail-add">+ Add project</button>
+      </div>
+    </aside>
+    <main class="main">
+      <div id="notice" hidden></div>
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <dialog id="project-dialog">
+    <header class="dlg-head"><i class="dlg-glyph"></i><div><h2>Add or edit a project</h2>
+    <p>A marketplace, a list of searches and how many pages of each. One request per page: 300 searches at 3 pages is at most 900 requests.</p></div></header>
+    <form id="project-form" method="dialog" class="dlg-body">
+      <div class="form-row">
+        <div><label for="p-name">Project name</label><input id="p-name" required placeholder="300 searches on amazon.com"></div>
+        <div><label for="p-domain">Marketplace (amazon_domain)</label><input id="p-domain" value="amazon.com" placeholder="amazon.com"></div>
+        <div><label for="p-pages">Pages per search</label><input id="p-pages" type="number" min="1" max="10" value="3"></div>
+      </div>
+      <div><label for="p-keywords">Searches, one per line. A line ending with a colon starts a group.</label><textarea id="p-keywords" required placeholder="Kitchen:&#10;air fryer&#10;coffee maker&#10;&#10;Fitness:&#10;yoga mat"></textarea></div>
+      <div class="help">Nothing is sent until you start a sweep. Sorting stays Amazon's default ("featured"), the way a shopper sees the page.</div>
+      <div class="form-foot">
+        <button type="button" id="p-cancel">Cancel</button>
+        <button type="submit" class="primary">Save project</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="key-dialog">
+    <header class="dlg-head"><i class="dlg-glyph key"></i><div><h2>Connect your SearchApi key</h2>
+    <p>The key stays in this server's memory and is used only to call SearchApi. Prefer a <code>.env</code> file with <code>SEARCHAPI_API_KEY=…</code>.</p></div></header>
+    <form id="key-form" method="dialog" class="dlg-body">
+      <input id="key-input" type="password" placeholder="Paste your API key" autocomplete="off">
+      <div class="form-foot">
+        <button type="button" id="key-cancel">Cancel</button>
+        <button type="submit" class="primary">Connect</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="raw-dialog">
+    <header class="dlg-head"><i class="dlg-glyph raw"></i><div><h2>Raw API response</h2><p id="raw-title"></p></div></header>
+    <div class="dlg-body"><pre id="raw-body"></pre>
+    <div class="form-foot"><button type="button" id="raw-close">Close</button></div></div>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
