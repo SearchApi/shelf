@@ -4,6 +4,10 @@ The Amazon shelf for a set of searches, from the [SearchApi Amazon Search API](h
 
 This is a local example application for developers. It is not a hosted service and not a seller tool: it reads public listings, nothing more.
 
+## Video walkthrough
+
+[How to Scrape Amazon Prices with an API (I Checked 18,000 Black Friday Deals)](https://www.youtube.com/watch?v=-zEIVWIbma0): the same 300 searches saved on October 27 and again during Black Friday week, compared product by product, then Shelf running from a clean clone.
+
 ## The API first
 
 One search, one page, one GET request:
