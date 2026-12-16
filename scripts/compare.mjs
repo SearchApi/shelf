@@ -42,6 +42,12 @@ for (const p of projects) {
   console.log(`- ${int(t.matched)} products had a price on both dates (${int(t.onlyBefore)} were only on the shelf before, ${int(t.onlyAfter)} only after).`);
   console.log(`- ${int(t.cheaper)} are cheaper (${pct(t.cheaper, t.matched)}), ${int(t.dearer)} dearer (${pct(t.dearer, t.matched)}), ${int(t.same)} the same. Median change ${signed(t.medianChangePct)}; among the cheaper ones the median drop is ${signed(t.medianDropPct)}.`);
   console.log(`- ${int(t.withStrike)} of the matched products show a struck-through price after (${pct(t.withStrike, t.matched)}); ${int(t.strikeNotCheaper)} of those (${pct(t.strikeNotCheaper, t.withStrike)}) are not cheaper than before. Advertised discount, median ${drop(t.medianAdvertisedPct)}; real change against the earlier date, median ${drop(t.medianRealPct)}.`);
+  const kindName = { list: "list price (manufacturer's or suggested)", typical: "typical price", was: "was price", other: "other label", none: "no label" };
+  const kinds = Object.entries(t.strikeByKind).sort((a, b) => b[1].withStrike - a[1].withStrike);
+  if (kinds.length) {
+    const labels = (k) => Object.entries(k.labels).sort((a, b) => b[1] - a[1]).map(([l, n]) => `"${l}" ${int(n)}`).join(", ");
+    console.log(`- What the struck-through price after says it is: ${kinds.map(([kind, k]) => `${kindName[kind] || kind} ${int(k.withStrike)} (${pct(k.withStrike, t.withStrike)}; ${pct(k.strikeNotCheaper, k.withStrike)} not cheaper; ${labels(k)})`).join("; ")}.`);
+  }
   console.log(`- ${int(t.listRaised)} products had their struck-through price raised, or gained one they did not have.`);
   console.log(`- Shelf-wide: struck-through price on ${t.strikeShareBefore}% → ${t.strikeShareAfter}% of products; limited-time deal badge ${t.dealShareBefore}% → ${t.dealShareAfter}%; coupon ${t.couponShareBefore}% → ${t.couponShareAfter}%; ads ${t.sponsoredShareBefore}% → ${t.sponsoredShareAfter}% of ${int(t.rowsBefore)} → ${int(t.rowsAfter)} listings.`);
   console.log(`- In ${t.firstChanged} of ${t.searches} searches the first organic listing changed; the biggest seller changed in ${t.topChanged}.\n`);
@@ -62,9 +68,9 @@ for (const p of projects) {
 
   const fake = c.rows.filter((r) => r.strikeNotCheaper).sort((a, b) => b.advertisedPct - a.advertisedPct).slice(0, top);
   console.log(`\n## Biggest advertised discounts that are not a lower price than before\n`);
-  console.log("| product | before | after | change | struck-through after | advertised |");
-  console.log("|---|---|---|---|---|---|");
-  for (const r of fake) console.log(`| ${short(r.title, 56)} | ${money(r.priceBefore)} | ${money(r.priceAfter)} | ${signed(r.changePct)} | ${money(r.originalAfter)} | -${r.advertisedPct}% |`);
+  console.log("| product | before | after | change | struck-through after | label | advertised |");
+  console.log("|---|---|---|---|---|---|---|");
+  for (const r of fake) console.log(`| ${short(r.title, 56)} | ${money(r.priceBefore)} | ${money(r.priceAfter)} | ${signed(r.changePct)} | ${money(r.originalAfter)} | ${r.strikeLabelAfter || "—"} | -${r.advertisedPct}% |`);
 
   const raised = c.rows.filter((r) => r.listRaised).sort((a, b) => (b.originalAfter - (b.originalBefore ?? b.priceBefore)) - (a.originalAfter - (a.originalBefore ?? a.priceBefore))).slice(0, top);
   console.log(`\n## Struck-through price raised, or new\n`);
@@ -72,5 +78,5 @@ for (const p of projects) {
   console.log("|---|---|---|---|---|");
   for (const r of raised) console.log(`| ${short(r.title, 56)} | ${money(r.priceBefore)} | ${money(r.originalBefore)} | ${money(r.priceAfter)} | ${money(r.originalAfter)} |`);
 
-  console.log(`\nTwo dates, two prices. A product that is cheaper here was cheaper on ${day(c.after.startedAt)} than on ${day(c.before.startedAt)}, for this delivery location, in Amazon's default order; it says nothing about the days in between. The struck-through price is Amazon's label, and the sales number is a floor for the past month, not for the sale day.\n`);
+  console.log(`\nTwo dates, two prices. A product that is cheaper here was cheaper on ${day(c.after.startedAt)} than on ${day(c.before.startedAt)}, for this delivery location, in Amazon's default order; it says nothing about the days in between. The struck-through price is Amazon's number, under Amazon's label (a list price never had to be charged), and the sales number is a floor for the past month, not for the sale day.\n`);
 }

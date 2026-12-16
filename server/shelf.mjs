@@ -51,6 +51,20 @@ export function slug(text) {
     .replace(/^-+|-+$/g, "") || "x";
 }
 
+// What the struck-through price claims to be, from Amazon's label next to it.
+// "list": a list or suggested price (manufacturer's, publisher's), which never had
+// to be charged. "typical": Amazon's typical price. "was": a price shown as charged
+// before. "other": any other label ("De" on amazon.com.br, "New Price"...), and
+// "none" when the listing carries no label. The raw label is kept as well.
+export function priceKind(label) {
+  const t = String(label || "").trim().replace(/[:\s]+$/, "").toLowerCase();
+  if (!t) return "none";
+  if (/\blist(a)?\b|list price|preço de capa|prix conseillé|uvp/.test(t)) return "list";
+  if (/^typical/.test(t)) return "typical";
+  if (/^was$/.test(t)) return "was";
+  return "other";
+}
+
 // One listing as it came back, shaped for the table. `rank` is the listing's
 // place across pages of the same keyword (page 1 rows + position on page 2...).
 export function normalizeProduct(raw, { keyword = "", group = "", page = 1, offset = 0 } = {}) {
@@ -68,6 +82,8 @@ export function normalizeProduct(raw, { keyword = "", group = "", page = 1, offs
     price,
     priceText: raw.price ? String(raw.price) : "",
     originalPrice,
+    originalPriceLabel: originalPrice !== null && raw.original_price_label ? String(raw.original_price_label).trim() : "",
+    originalPriceKind: originalPrice !== null ? priceKind(raw.original_price_label) : null,
     discountPct,
     rating: num(raw.rating),
     reviews: num(raw.reviews),
@@ -294,6 +310,9 @@ export function compare(before, after, { tolerancePct = 1 } = {}) {
       originalAfter: strikeAfter ? a.originalPrice : null,
       advertisedPct: strikeAfter ? a.discountPct : null,
       advertisedBeforePct: strikeBefore ? b.discountPct : null,
+      // What the struck-through price on the "after" date says it is (see priceKind).
+      strikeKindAfter: strikeAfter ? a.originalPriceKind : null,
+      strikeLabelAfter: strikeAfter ? a.originalPriceLabel : "",
       // A struck-through price on the "after" date that is not a lower price than the "before" date.
       strikeNotCheaper: strikeAfter && verdict !== "cheaper",
       // The struck-through price itself went up, or appeared where there was none.
@@ -323,6 +342,20 @@ export function compare(before, after, { tolerancePct = 1 } = {}) {
   const listRaised = rows.filter((r) => r.listRaised);
   const share = (n, d) => (d ? Math.round((n / d) * 100) : null);
 
+  // Struck-through prices after, split by what they claim to be, and by the label as printed.
+  const byKind = (items) => {
+    const out = {};
+    for (const r of items) {
+      if (r.advertisedPct === null) continue;
+      const k = out[r.strikeKindAfter] || (out[r.strikeKindAfter] = { withStrike: 0, strikeNotCheaper: 0, labels: {} });
+      k.withStrike += 1;
+      if (r.strikeNotCheaper) k.strikeNotCheaper += 1;
+      const label = r.strikeLabelAfter || "(none)";
+      k.labels[label] = (k.labels[label] || 0) + 1;
+    }
+    return out;
+  };
+
   const summarize = (items) => ({
     matched: items.length,
     cheaper: items.filter((r) => r.verdict === "cheaper").length,
@@ -340,6 +373,7 @@ export function compare(before, after, { tolerancePct = 1 } = {}) {
     dealAfter: items.filter((r) => r.dealAfter).length,
     couponBefore: items.filter((r) => r.couponBefore).length,
     couponAfter: items.filter((r) => r.couponAfter).length,
+    strikeByKind: byKind(items),
   });
 
   const byGroup = new Map();

@@ -1045,7 +1045,7 @@ function renderCompareTable() {
 function downloadCompareCsv() {
   const c = state.cmp.data;
   const rows = compareFiltered();
-  const cols = ["asin", "title", "brand", "group", "keyword", "priceBefore", "priceAfter", "changePct", "verdict", "originalBefore", "originalAfter", "advertisedPct", "strikeNotCheaper", "listRaised", "dealBefore", "dealAfter", "couponBefore", "couponAfter", "sponsoredBefore", "sponsoredAfter", "rankBefore", "rankAfter", "salesBefore", "salesAfter", "link"];
+  const cols = ["asin", "title", "brand", "group", "keyword", "priceBefore", "priceAfter", "changePct", "verdict", "originalBefore", "originalAfter", "strikeLabelAfter", "strikeKindAfter", "advertisedPct", "strikeNotCheaper", "listRaised", "dealBefore", "dealAfter", "couponBefore", "couponAfter", "sponsoredBefore", "sponsoredAfter", "rankBefore", "rankAfter", "salesBefore", "salesAfter", "link"];
   const esc = (v) => {
     let s = v === null || v === undefined ? "" : String(v);
     if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`;

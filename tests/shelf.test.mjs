@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtemp, rm, readdir } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import { num, parseSales, normalizeProduct, aggregate, compare, toCsv, median, slug } from "../server/shelf.mjs";
+import { num, parseSales, normalizeProduct, aggregate, compare, toCsv, median, slug, priceKind } from "../server/shelf.mjs";
 import { buildParams, Usage } from "../server/searchapi.mjs";
 import { Store, validateProject } from "../server/store.mjs";
 import { runSweep, planSweep, shouldContinue } from "../server/sweeper.mjs";
@@ -274,4 +274,46 @@ test("compare tolerates a tighter or looser threshold", () => {
   const after = aggregate([page([item("B1", { extracted_price: 98 })])]);
   assert.equal(compare(before, after).rows[0].verdict, "cheaper");
   assert.equal(compare(before, after, { tolerancePct: 5 }).rows[0].verdict, "same");
+});
+
+test("priceKind reads what the struck-through price claims to be", () => {
+  for (const l of ["List", "List Price", "List Price:", "Digital List Price", "Print List Price", "Lista", "Preço de capa sugerido"]) assert.equal(priceKind(l), "list", l);
+  for (const l of ["Typical", "Typical price", "Typical price:"]) assert.equal(priceKind(l), "typical", l);
+  assert.equal(priceKind("Was"), "was");
+  assert.equal(priceKind("Was:"), "was");
+  assert.equal(priceKind("De"), "other");
+  assert.equal(priceKind("New Price"), "other");
+  assert.equal(priceKind(""), "none");
+  assert.equal(priceKind(undefined), "none");
+});
+
+test("normalizeProduct keeps the struck-through label only when there is a struck-through price", () => {
+  const p = normalizeProduct({ asin: "B1", extracted_price: 10, extracted_original_price: 20, original_price_label: " Typical price " });
+  assert.equal(p.originalPriceLabel, "Typical price");
+  assert.equal(p.originalPriceKind, "typical");
+  const q = normalizeProduct({ asin: "B2", extracted_price: 10, original_price_label: "List" });
+  assert.equal(q.originalPriceLabel, "");
+  assert.equal(q.originalPriceKind, null);
+});
+
+test("compare splits struck-through prices by label", () => {
+  const page = (rows) => ({ keyword: "k", group: "", page: 1, response: response(rows, false) });
+  const before = aggregate([page([item("B1", { extracted_price: 10 }), item("B2", { extracted_price: 20 }), item("B3", { extracted_price: 30 })])]);
+  const after = aggregate([
+    page([
+      item("B1", { extracted_price: 10, extracted_original_price: 40, original_price_label: "List Price" }),
+      item("B2", { extracted_price: 15, extracted_original_price: 25, original_price_label: "Typical" }),
+      item("B3", { extracted_price: 30, extracted_original_price: 35 }),
+    ]),
+  ]);
+  const c = compare(before, after);
+  const by = Object.fromEntries(c.rows.map((r) => [r.asin, r]));
+  assert.equal(by.B1.strikeKindAfter, "list");
+  assert.equal(by.B1.strikeLabelAfter, "List Price");
+  assert.equal(by.B3.strikeKindAfter, "none");
+  const k = c.totals.strikeByKind;
+  assert.deepEqual(k.list, { withStrike: 1, strikeNotCheaper: 1, labels: { "List Price": 1 } });
+  assert.deepEqual(k.typical, { withStrike: 1, strikeNotCheaper: 0, labels: { Typical: 1 } });
+  assert.deepEqual(k.none, { withStrike: 1, strikeNotCheaper: 1, labels: { "(none)": 1 } });
+  assert.equal(c.groups[0].strikeByKind.list.withStrike, 1);
 });
